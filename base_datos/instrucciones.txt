@@ -1,0 +1,5 @@
+para ejecutar el script <script_bd.sql> (que creara la base de datos) en MySQL
+1. Abre MySQL Workbench y entra en tu instancia local.
+2. Ve al menú File > Open SQL Script... y selecciona script_bd.sql.
+3. Haz clic en el icono del rayo para ejecutar todo el archivo.
+4. En el panel de la izquierda ("Schemas"), haz clic derecho y selecciona Refresh All. Debería aparecer la nueva base de datos.
